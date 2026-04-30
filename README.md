@@ -14,4 +14,4 @@ This is a simple **ASP.NET Core Web API** project demonstrating basic **CRUD ope
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/boktiarmahamud/AspCoreWebApiCRUD.git
